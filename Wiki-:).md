@@ -1,1 +1,0 @@
-Bienvenido al Wiki del Repositorio del Curso Git u Github!!
