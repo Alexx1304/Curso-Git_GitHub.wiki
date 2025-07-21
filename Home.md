@@ -2,4 +2,4 @@
 
 # Instalación
 
-[Instalación](Instalación)
+[Instalación](https://github.com/Alex13042001/Curso-Git_GitHub/wiki/Intalaci%C3%B3n)
